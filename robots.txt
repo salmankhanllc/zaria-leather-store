@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://salmankhanllc.github.io/zaria-leather-store/sitemap.xml
